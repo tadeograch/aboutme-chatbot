@@ -40,6 +40,7 @@ Instala los requisitos:
 ```bash
 pip install -r requirements.txt
 ```
+No olvides de agregar la variable de entorno OPENAI_API_KEY con el valor de tu api key.
 
 ## Cómo usarlo
 
@@ -51,7 +52,7 @@ Para hacer preguntas, ejecuta el cliente CLI con tu consulta, por ejemplo:
 ```bash
 python client.py "¿Cuáles son sus motivaciones?"
 ```
-También puedes interactuar con el LangServe Playground desde tu navegador::
+También puedes interactuar con el LangServe Playground desde tu navegador:
 ```bash
 http://localhost:8000/aboutme_chatbot/playground
 ```

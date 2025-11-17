@@ -1,0 +1,14 @@
+# LangChain stack
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+langchain-text-splitters>=0.2.0
+langserve>=0.2.0
+
+# Vector store
+faiss-cpu>=1.7.4
+
+# FastAPI backend
+fastapi>=0.110
+uvicorn>=0.30
